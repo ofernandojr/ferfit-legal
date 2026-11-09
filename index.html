@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ferfit · Política de privacidade</title>
 <style>
-  :root { --bg: #ffffff; --fg: #1a1d1f; --muted: #5f6368; --accent: #d74501; --line: #e3e5e8; }
+  :root { --bg: #ffffff; --fg: #1a1d1f; --muted: #5f6368; --accent: #d74501; --line: #e3e5e8; --soft: #f6f7f8; }
   @media (prefers-color-scheme: dark) {
-    :root { --bg: #0d0f10; --fg: #f1f3f4; --muted: #9aa0a6; --accent: #fc7a02; --line: #2c3235; }
+    :root { --bg: #0d0f10; --fg: #f1f3f4; --muted: #9aa0a6; --accent: #fc7a02; --line: #2c3235; --soft: #16191b; }
   }
   body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
   main { max-width: 760px; margin: 0 auto; padding: 24px 16px 48px; }
@@ -21,21 +21,38 @@
   hr { border: 0; border-top: 1px solid var(--line); margin: 40px 0; }
   a { color: var(--accent); }
   .brand { font-weight: 800; letter-spacing: .25em; color: var(--accent); font-size: .8rem; }
+  .box { background: var(--soft); border: 1px solid var(--line); border-radius: 12px; padding: 12px 16px; }
+  .table { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; font-size: .94rem; }
+  th, td { text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); padding: 8px 10px 8px 0; }
+  th { color: var(--muted); font-weight: 600; }
 </style>
 </head>
 <body>
 <main>
 <div class="brand">FERFIT</div>
 <h1>Política de privacidade</h1>
-<p class="muted">Atualizada em 1º de outubro de 2026 · <a href="#en">English version below</a></p>
+<p class="muted">Versão de 9 de novembro de 2026 · <a href="#en">English version below</a> · <a href="https://ferfit.com.br/termos">Termos de uso</a></p>
 
-<p>O Ferfit é um app de treino para celular Android e relógio Wear OS. Esta política explica quais dados o app usa, para quê e onde eles ficam. Resumo: <strong>seus dados ficam no seu celular e no seu relógio e são guardados na sua conta Ferfit (Firebase, do Google) e, como cópia, no seu próprio Google Drive</strong>, para você não perder nada ao trocar de aparelho. O Ferfit não vende dados, não mostra anúncios e não usa ferramentas de análise ou rastreamento.</p>
+<div class="box">
+<p><strong>Resumo.</strong> O Ferfit é um app de treino para celular Android e relógio Wear OS. Seus dados ficam no seu celular, no seu relógio e na sua conta Ferfit, guardada no servidor do Ferfit no Brasil (Hostinger, São Paulo). Uma cópia vai para o seu próprio Google Drive se você entrar com o Google. O Ferfit não vende dados, não mostra anúncios e não usa ferramentas de análise, rastreamento ou inteligência artificial. Você pode baixar uma cópia dos seus dados ou excluir a conta pelo app, quando quiser.</p>
+</div>
 
-<h2>1. Dados que o app usa</h2>
+<h2>1. Quem cuida dos seus dados</h2>
+<p>O responsável pelos seus dados (controlador, na Lei Geral de Proteção de Dados, LGPD) é o desenvolvedor do Ferfit, que você contata pelo e-mail abaixo.</p>
+<p>Canal de privacidade (encarregado pelo tratamento de dados): <a href="mailto:suporte@ferfit.com.br">suporte@ferfit.com.br</a>. Respondemos em até 15 dias.</p>
+
+<h2>2. Dados que o app usa</h2>
 <h3>Conta</h3>
 <ul>
-  <li>Para usar o app, você entra com a sua conta Google. O app recebe seu nome, email e foto de perfil.</li>
-  <li>O Ferfit cria a sua <strong>conta Ferfit</strong> no Firebase Authentication (serviço do Google) e guarda um cadastro com nome, email, endereço da foto, datas e número de acessos, versão do app e do Android.</li>
+  <li>Para usar o app, você entra com a sua conta Google (o app recebe seu nome, e-mail e foto de perfil) ou cria uma conta com e-mail, celular e senha.</li>
+  <li>O Ferfit cria a sua <strong>conta Ferfit</strong> no servidor do próprio Ferfit e guarda um cadastro com nome, e-mail, endereço da foto, datas e número de acessos, versão do app, do Android e o modelo do aparelho.</li>
+  <li>Na conta criada com e-mail, também ficam o celular, a data de nascimento, o sexo, o peso e a altura informados no cadastro. A senha é guardada só de forma criptografada (hash), e ninguém, nem a equipe do Ferfit, consegue lê-la. O e-mail é confirmado com um código, que também serve para criar uma nova senha.</li>
+  <li>Qual versão destes Termos de uso e desta política você aceitou, quando e por qual versão do app (para provar o seu aceite).</li>
+</ul>
+<h3>Questionário “Monte seu plano”</h3>
+<ul>
+  <li>Depois de criar a conta, o app pergunta seu objetivo, seu nível, quantos dias e minutos você treina, o equipamento que tem e como você corre. As respostas sugerem um programa de treino e ficam na sua conta, para o app não perguntar de novo. Você pode mudar o programa quando quiser.</li>
 </ul>
 <h3>Treinos e corpo</h3>
 <ul>
@@ -53,6 +70,31 @@
   <li><strong>Gravação</strong>, com a sua permissão: os treinos feitos no Ferfit, para aparecerem no Samsung Health.</li>
   <li>Os dados do Health Connect nunca são vendidos, compartilhados com terceiros ou <strong>usados para publicidade</strong>.</li>
 </ul>
+<h3>Strava (opcional)</h3>
+<ul>
+  <li>Se você conectar o Strava, cada treino terminado é enviado à sua conta Strava como uma atividade (título, exercícios e séries, batimentos e, nas atividades ao ar livre, o trajeto GPS).</li>
+  <li>O servidor do Ferfit guarda o número e o nome do seu perfil de atleta no Strava, as datas da conexão e quais treinos já foram enviados (para não enviar duas vezes). As chaves de acesso ao Strava ficam só no seu celular. Desconecte quando quiser no app ou nas configurações do Strava.</li>
+</ul>
+<h3>Avisos do Ferfit (opcional)</h3>
+<ul>
+  <li>Para receber avisos e novidades da equipe Ferfit, o servidor guarda o identificador de notificações do aparelho (token do Firebase Cloud Messaging, do Google), ligado à sua conta. Ele sai da conta quando você sai do app ou desliga em Configurações › Notificações › Receber avisos e novidades. As notificações também podem ser desligadas nas configurações do Android.</li>
+</ul>
+<h3>Amigos, desafios e convites (opcionais)</h3>
+<ul>
+  <li>Só quem você adicionar como amigo (pelo seu código Ferfit, depois que um dos dois aceitar o pedido do outro) vê seu primeiro nome com a inicial do sobrenome, sua foto de perfil (a do Google ou a que você escolher no app, guardada no servidor do Ferfit) e os desafios em que vocês dois estão. Seus treinos não aparecem para amigos.</li>
+  <li>Quem recebe um pedido seu vê o mesmo nome e foto para decidir se aceita; quem enviou o pedido vê só o seu código até você aceitar.</li>
+  <li>Num desafio em grupo, quem entrou com o código do desafio vê o mesmo nome e o seu total no período. Seu e-mail e telefone nunca aparecem. Quando alguém usa seu código de convite, você vê apenas quantos amigos entraram e assinaram.</li>
+  <li>Desfazer a amizade, sair do desafio ou excluir a conta tira você dessas listas na hora.</li>
+</ul>
+<h3>Relatórios de erro</h3>
+<ul>
+  <li>Se o app fechar sozinho por um erro, no celular ou no relógio, ele guarda o relatório técnico do erro (onde no código aconteceu, versão do app, modelo do aparelho e versão do Android) e o envia ao servidor do Ferfit na próxima vez que abrir, ligado à sua conta quando você está conectado. Serve só para corrigir o erro e não leva treinos, fotos nem dados de saúde.</li>
+</ul>
+<h3>Registros de acesso e segurança</h3>
+<ul>
+  <li>A data, a hora e o endereço IP de cada entrada na conta e do uso do app (no máximo um registro a cada 10 minutos), como pede o Marco Civil da Internet (Lei 12.965/2014, art. 15).</li>
+  <li>Contagens de tentativas por endereço ou conta, para barrar ataques (limites de tentativas de login, por exemplo).</li>
+</ul>
 <h3>Música no relógio (opcional)</h3>
 <ul>
   <li>Com o acesso às notificações, o app do celular lê apenas as informações da música em reprodução (título, artista e o app que está tocando, com o ícone dele) para mostrá-la e controlá-la pelo relógio. Outras notificações não são lidas nem guardadas.</li>
@@ -64,80 +106,164 @@
 <h3>Assinatura Ferfit Pro (opcional)</h3>
 <ul>
   <li>A assinatura é vendida e cobrada pela Google Play. O Ferfit não recebe nem guarda dados de pagamento (cartão, endereço de cobrança).</li>
-  <li>O app consulta a Google Play para saber se a assinatura está ativa e guarda na sua conta Ferfit apenas se você é assinante, o plano escolhido e a data da última verificação.</li>
+  <li>O app consulta a Google Play para saber se a assinatura está ativa, e o servidor do Ferfit confirma a compra com a Google Play. A sua conta Ferfit guarda se você é assinante, o plano, a validade, a situação da assinatura e o registro da compra (identificador da Google Play, datas e situação).</li>
+</ul>
+<h3>Site e contato</h3>
+<ul>
+  <li>Mensagens enviadas pelo formulário do site (nome, e-mail, assunto e texto), para responder você.</li>
 </ul>
 
-<h2>2. Onde os dados ficam</h2>
+<h2>3. Para que usamos e com qual base legal</h2>
+<div class="table"><table>
+  <tr><th>Para quê</th><th>Dados</th><th>Base legal (LGPD)</th></tr>
+  <tr><td>Criar e manter sua conta, sincronizar celular e relógio, guardar e mostrar seus treinos, programas e metas, amigos e desafios</td><td>Conta, questionário, treinos (sem os dados de saúde), configurações, amigos e desafios</td><td>Execução do contrato que você aceita nos Termos de uso (art. 7º, V)</td></tr>
+  <tr><td>Medir e mostrar batimentos, prontidão, composição corporal, medidas e fotos de evolução, e gravar no Health Connect</td><td>Dados de saúde: batimentos, sono, peso e composição, medidas, fotos de evolução, treinos com batimentos</td><td>Seu consentimento específico e em destaque (art. 11, I), dado no aceite e nas permissões do Android e do Health Connect</td></tr>
+  <tr><td>Medir distância e trajeto em atividades ao ar livre</td><td>Localização durante o treino</td><td>Seu consentimento (permissão de localização) e execução do contrato (art. 7º, I e V)</td></tr>
+  <tr><td>Enviar treinos ao Strava, receber avisos do Ferfit, mostrar a música no relógio</td><td>Dados do Strava, token de notificações, música em reprodução</td><td>Seu consentimento, ao ligar cada recurso (art. 7º, I e art. 11, I)</td></tr>
+  <tr><td>Vender e confirmar a assinatura, cumprir obrigações de consumo e fiscais</td><td>Situação e registro da compra</td><td>Execução do contrato e cumprimento de obrigação legal (art. 7º, II e V)</td></tr>
+  <tr><td>Guardar os registros de acesso pedidos pela lei e provar seu aceite</td><td>Data, hora e IP; versão aceita dos termos</td><td>Cumprimento de obrigação legal e exercício de direitos (art. 7º, II e VI)</td></tr>
+  <tr><td>Proteger as contas contra ataques, corrigir erros do app e fazer cópias de segurança</td><td>Contagens de tentativas, relatórios de erro, cópias do banco</td><td>Legítimo interesse em manter o serviço seguro e funcionando (art. 7º, IX), sempre o mínimo necessário</td></tr>
+  <tr><td>Responder mensagens</td><td>Formulário do site, e-mails</td><td>Seu pedido (art. 7º, V) e legítimo interesse (art. 7º, IX)</td></tr>
+</table></div>
+<p>Retirar o consentimento é tão fácil quanto dar: desligue a permissão, desconecte o Strava, desligue os avisos ou exclua a conta. Sem os dados de saúde, o app continua funcionando, só sem os recursos que dependem deles.</p>
+
+<h2>4. Onde os dados ficam</h2>
 <ul>
   <li><strong>No aparelho</strong>: tudo fica no celular e no relógio. As fotos de evolução ficam na área privada do app, fora da galeria.</li>
   <li><strong>Entre o celular e o relógio</strong>: sincronização direta entre os seus aparelhos pelo Google Play Services (Wear OS), criptografada.</li>
-  <li><strong>Conta Ferfit (Firebase / Cloud Firestore)</strong>: o cadastro, a situação da assinatura e os dados do app (programas, exercícios, treinos, medidas, metas e configurações), em servidores do Google em São Paulo. As fotos de evolução não vão para o Firebase.</li>
+  <li><strong>Conta Ferfit</strong>: o cadastro, a situação da assinatura e os dados do app (programas, exercícios, treinos, medidas, metas, respostas do questionário e configurações), no banco de dados do próprio Ferfit, hospedado na Hostinger em São Paulo. As fotos de evolução não vão para a conta.</li>
+  <li><strong>Cópias de segurança do banco</strong>: uma por dia no próprio servidor, e uma cópia <strong>criptografada</strong> fora dele, no GitHub (Estados Unidos), para recuperar o serviço se o servidor falhar. Essa cópia é cifrada no servidor antes de sair, e só o Ferfit tem a chave para abri-la: o GitHub guarda um arquivo que não consegue ler.</li>
   <li><strong>Seu Google Drive</strong>: uma cópia de segurança dos dados e as fotos de evolução, na pasta “Ferfit” do <strong>seu</strong> Drive. O app usa a permissão restrita <em>drive.file</em> e só enxerga os arquivos que ele mesmo criou.</li>
   <li><strong>Ao sair da conta</strong>: os dados saem do celular e do relógio e continuam na sua conta Ferfit e no seu Drive. Quem entrar depois no mesmo aparelho só vê os próprios dados. O app não usa o backup automático do Android.</li>
 </ul>
 
-<h2>3. Compartilhamento</h2>
-<p>O Ferfit não vende nem compartilha seus dados. O Google (Firebase e Drive) guarda os dados para a sua conta, e a Google Play processa a compra da assinatura, sob a política de privacidade do Google. Os outros envios acontecem quando você pede: a gravação no Health Connect e as imagens que você escolher compartilhar (cartões para story).</p>
+<h2>5. Com quem os dados são compartilhados</h2>
+<p>O Ferfit não vende nem aluga seus dados. Para o serviço funcionar, estes fornecedores tratam dados em nome do Ferfit (operadores) ou recebem o que você pede para enviar:</p>
+<div class="table"><table>
+  <tr><th>Quem</th><th>O que faz</th><th>Onde</th></tr>
+  <tr><td>Hostinger</td><td>Hospeda o servidor, o banco de dados, o site e o e-mail suporte@ferfit.com.br</td><td>Brasil (São Paulo)</td></tr>
+  <tr><td>Google</td><td>Login com o Google, notificações (Firebase Cloud Messaging), cobrança da assinatura (Google Play), a cópia no seu Drive e a sincronização entre celular e relógio</td><td>Estados Unidos e outros países</td></tr>
+  <tr><td>GitHub (Microsoft)</td><td>Guarda a cópia de segurança criptografada do banco, por 90 dias</td><td>Estados Unidos</td></tr>
+  <tr><td>Strava</td><td>Recebe os treinos que você decide enviar, depois que você conecta a sua conta</td><td>Estados Unidos</td></tr>
+  <tr><td>Health Connect / Samsung Health</td><td>Recebem os treinos que você permite gravar, dentro do seu próprio aparelho</td><td>No seu aparelho</td></tr>
+</table></div>
+<p>Também enviamos dados quando a lei obriga (ordem judicial ou pedido de autoridade competente) e quando você compartilha um cartão de treino em outro app.</p>
 
-<h2>4. Base legal e consentimento</h2>
-<p>Ao entrar, você aceita esta política e consente com o tratamento dos seus dados, inclusive de saúde, para as finalidades descritas (Lei Geral de Proteção de Dados, art. 7º e art. 11). Você pode retirar o consentimento a qualquer momento excluindo a conta.</p>
+<h2>6. Transferência para outros países</h2>
+<p>Google, GitHub e Strava ficam fora do Brasil. Essas transferências seguem o art. 33 da LGPD: são necessárias para entregar o serviço que você pediu (art. 33, IX) e contam com as garantias contratuais desses fornecedores. A cópia guardada no GitHub vai criptografada.</p>
 
-<h2>5. Seus controles e exclusão</h2>
+<h2>7. Por quanto tempo guardamos</h2>
+<div class="table"><table>
+  <tr><th>Dado</th><th>Tempo</th></tr>
+  <tr><td>Conta, dados do app, questionário, amigos e desafios, aceites dos termos</td><td>Enquanto a conta existir. Ao excluir a conta, são apagados na hora</td></tr>
+  <tr><td>Cópias de segurança do banco</td><td>14 dias no servidor e 90 dias na cópia criptografada (depois de excluir a conta, seus dados ainda podem ficar nelas até esse prazo, sem uso)</td></tr>
+  <tr><td>Registros de acesso (data, hora e IP)</td><td>6 meses (Marco Civil da Internet)</td></tr>
+  <tr><td>Relatórios de erro</td><td>90 dias</td></tr>
+  <tr><td>Contagens de uso (entradas, mudanças na assinatura)</td><td>12 meses; ao excluir a conta, deixam de apontar para você</td></tr>
+  <tr><td>Avisos no sino do app</td><td>60 dias</td></tr>
+  <tr><td>Mensagens do formulário do site</td><td>12 meses</td></tr>
+  <tr><td>Conexão com o Strava depois de desconectada</td><td>90 dias</td></tr>
+  <tr><td>Sessões do app</td><td>Até você sair, por no máximo 180 dias</td></tr>
+  <tr><td>Registros de compra da assinatura</td><td>5 anos, sem ligação com a conta depois que ela é excluída (obrigações de consumo e fiscais)</td></tr>
+  <tr><td>Cópia no seu Google Drive</td><td>Você decide: apague a pasta “Ferfit” quando quiser</td></tr>
+</table></div>
+
+<h2>8. Seus direitos</h2>
+<p>Pela LGPD (art. 18), você pode pedir a qualquer momento:</p>
+<ul>
+  <li>confirmação de que tratamos seus dados e acesso a eles;</li>
+  <li>correção de dados incompletos, errados ou desatualizados;</li>
+  <li>anonimização, bloqueio ou eliminação de dados desnecessários ou tratados em desacordo com a lei;</li>
+  <li>portabilidade: uma cópia dos seus dados em formato aberto (JSON);</li>
+  <li>eliminação dos dados tratados com o seu consentimento, e informação sobre o que acontece se você não der o consentimento;</li>
+  <li>informação sobre com quem compartilhamos seus dados;</li>
+  <li>revogação do consentimento e oposição a um tratamento que descumpra a lei;</li>
+  <li>revisão de decisões tomadas só de forma automática (o Ferfit não toma decisões assim; veja o item 12).</li>
+</ul>
+<p><strong>Como pedir</strong>: no app, em Perfil › Conta e assinatura (editar dados, <strong>Baixar meus dados</strong> e excluir conta), ou pelo e-mail <a href="mailto:suporte@ferfit.com.br">suporte@ferfit.com.br</a>, a partir do e-mail da conta. A confirmação e o acesso simples saem na hora pelo app; uma resposta completa por e-mail sai em até 15 dias. Você também pode reclamar à Autoridade Nacional de Proteção de Dados (ANPD), em <a href="https://www.gov.br/anpd">gov.br/anpd</a>.</p>
+
+<h2>9. Exclusão da conta</h2>
 <ul>
   <li>Apague treinos, medidas e fotos no app a qualquer momento; a exclusão vale também para o relógio e para a sua conta.</li>
-  <li><strong>Excluir a conta</strong>: em Configurações › Conta › Excluir conta, a conta e todos os dados guardados nela no Firebase são apagados na hora. Também dá para pedir pelo email abaixo, como explicado em <a href="https://ofernandojr.github.io/ferfit-legal/excluir-conta.html">ofernandojr.github.io/ferfit-legal/excluir-conta.html</a>.</li>
+  <li><strong>Excluir a conta</strong>: em Perfil › Conta e assinatura › Excluir conta, a conta e todos os dados guardados nela são apagados na hora. Também dá para pedir pelo e-mail, como explicado em <a href="https://ferfit.com.br/excluir-conta">excluir conta</a>.</li>
   <li>Excluir a conta ou desinstalar o app <strong>não cancela a assinatura</strong>: cancele na Google Play, em Pagamentos e assinaturas › Assinaturas.</li>
   <li>Desinstalar o app apaga os dados guardados no aparelho. O backup pode ser apagado no Google Drive (pasta “Ferfit”), e o acesso do app à sua conta pode ser revogado em <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
   <li>As permissões do Health Connect, da localização, dos sensores e das notificações podem ser retiradas nas configurações do Android ou do Health Connect.</li>
 </ul>
 
-<h2>6. Segurança</h2>
-<p>As conexões com o Firebase e o Drive são criptografadas. As regras de segurança do banco deixam cada conta ler e gravar apenas os próprios dados. No aparelho, os dados ficam no armazenamento privado do Android.</p>
+<h2>10. Segurança e incidentes</h2>
+<p>Todas as conexões são criptografadas (HTTPS). Cada conta só acessa os próprios dados, com uma sessão própria do app; as senhas e as sessões são guardadas só em hash; o banco de dados não fica exposto na internet; o painel da equipe aceita só contas autorizadas e registra o que é feito nele. No aparelho, os dados ficam no armazenamento privado do Android.</p>
+<p>Se acontecer um incidente de segurança que possa trazer risco ou dano relevante a você, avisamos você e a ANPD em até 3 dias úteis, dizendo o que aconteceu, quais dados foram afetados e o que fazer (Resolução CD/ANPD nº 15/2024).</p>
 
-<h2>7. Saúde</h2>
+<h2 id="cookies">11. Cookies</h2>
+<p>O site do Ferfit não usa cookies de publicidade, de análise ou de rastreamento, nem ferramentas de terceiros. O único cookie é o da sessão do painel da equipe (estritamente necessário, só para quem administra o Ferfit). O app não usa cookies. Por isso não há banner de cookies.</p>
+
+<h2>12. Decisões automáticas e inteligência artificial</h2>
+<p>O Ferfit não usa inteligência artificial e não toma decisões automáticas que afetem seus direitos. As sugestões do app (o plano do questionário, a prontidão do dia, a fadiga muscular, a próxima carga) são calculadas por regras fixas, no seu aparelho, e você pode ignorá-las ou mudá-las.</p>
+
+<h2>13. Saúde</h2>
 <p>O Ferfit não é um dispositivo médico. Prontidão, fadiga muscular, zonas de frequência cardíaca e composição corporal são apenas informativos e não substituem orientação profissional.</p>
 
-<h2>8. Crianças</h2>
-<p>O app não é destinado a menores de 13 anos e não coleta dados deles de propósito.</p>
+<h2>14. Crianças e adolescentes</h2>
+<p>O app não é destinado a menores de 13 anos e não coleta dados deles de propósito. Adolescentes de 13 a 17 anos devem usar o Ferfit com a autorização dos pais ou responsáveis, e os dados deles são tratados no seu melhor interesse (LGPD, art. 14). Se você souber de uma conta de criança, escreva para o canal de privacidade e ela será excluída.</p>
 
-<h2>9. Mudanças e contato</h2>
-<p>Se esta política mudar, a nova versão é publicada nesta página com a data atualizada. Dúvidas ou pedidos sobre seus dados, inclusive pela LGPD: <a href="mailto:fejrdev@outlook.com">fejrdev@outlook.com</a>.</p>
+<h2>15. Mudanças nesta política</h2>
+<p>A versão nova é publicada nesta página com a data atualizada. Mudanças importantes aparecem no app antes de valer, e o app pede o seu aceite de novo. As versões anteriores podem ser pedidas pelo canal de privacidade.</p>
 
 <hr>
 
 <div id="en" class="brand">FERFIT</div>
 <h1>Privacy policy</h1>
-<p class="muted">Updated October 1, 2026</p>
+<p class="muted">Version of November 9, 2026 · <a href="https://ferfit.com.br/termos">Terms of use</a> (Portuguese)</p>
 
-<p>Ferfit is a workout app for Android phones and Wear OS watches. In short: <strong>your data stays on your phone and watch and is kept in your Ferfit account (Firebase, by Google) and, as a copy, in your own Google Drive</strong>, so nothing is lost when you change phones. Ferfit does not sell data, shows no ads and uses no analytics or tracking tools.</p>
+<p>Ferfit is a workout app for Android phones and Wear OS watches. In short: your data stays on your phone and watch and in your Ferfit account, kept on Ferfit's server in Brazil (Hostinger, São Paulo), and, when you sign in with Google, as a copy in your own Google Drive. Ferfit does not sell data, shows no ads and uses no analytics, tracking or artificial intelligence. You can download a copy of your data or delete your account in the app at any time.</p>
 
-<h2>1. Data the app uses</h2>
+<h2>1. Who is responsible</h2>
+<p>The controller of your data (under Brazil's LGPD) is Ferfit's developer. Privacy contact (data protection officer channel): <a href="mailto:suporte@ferfit.com.br">suporte@ferfit.com.br</a>, answered within 15 days.</p>
+
+<h2>2. Data the app uses</h2>
 <ul>
-  <li><strong>Account</strong>: you sign in with Google; the app receives your name, email and profile photo. Ferfit creates your account in Firebase Authentication and keeps an account record (name, email, photo address, sign-in dates and count, app and Android versions).</li>
+  <li><strong>Account</strong>: you sign in with Google (name, email and profile photo) or create an account with email, phone and password. Ferfit keeps an account record (name, email, photo address, sign-in dates and count, app and Android versions, device model); accounts created with email also keep the phone, birth date, sex, weight and height given at sign-up; the password is only stored hashed. It also keeps which version of the Terms and of this policy you accepted, when and from which app version.</li>
+  <li><strong>“Monte seu plano” questionnaire</strong>: your goal, level, training days and minutes, equipment and how you run, to suggest a program; kept in your account so you are asked only once.</li>
   <li><strong>Workouts and body</strong>: programs, exercises, workouts (sets, loads, reps, times, heart rate, distance, GPS route, steps, calories), records, goals, achievements and settings; body measurements and progress photos you record.</li>
   <li><strong>Watch sensors</strong>: heart rate, steps, calories and altitude during workouts. <strong>Location (GPS)</strong> only while an outdoor activity is in progress, never in the background outside a workout.</li>
   <li><strong>Health Connect</strong> (with your permission): reads sleep, heart rate, heart rate variability, resting heart rate, weight and body composition only to show readiness, body composition and goals; they are not stored (except the starting weight of a weight goal you create). Writes the workouts done in Ferfit. Never sold, shared with third parties or <strong>used for advertising</strong>.</li>
-  <li><strong>Music on the watch</strong> (optional): with notification access, only the playing media's information (title, artist and the playing app with its icon). <strong>Voice cues</strong> use the device's text-to-speech; no microphone.</li>
-  <li><strong>Ferfit Pro subscription</strong> (optional): sold and billed by Google Play; Ferfit never receives payment data. The app asks Google Play whether the subscription is active and keeps in your Ferfit account only whether you subscribe, the chosen plan and when it was last checked.</li>
+  <li><strong>Strava</strong> (optional): once connected, each finished workout is sent to your Strava account (title, exercises and sets, heart rate and, outdoors, the GPS route). Ferfit's server keeps your Strava athlete number and name, the connection dates and which workouts were sent; the Strava access keys stay on your phone.</li>
+  <li><strong>Ferfit notices</strong> (optional): the device's notification token (Firebase Cloud Messaging, by Google), removed when you sign out or turn the notices off.</li>
+  <li><strong>Friends, challenges and invites</strong> (optional): only accepted friends see your first name and last initial, your profile photo and the challenges you share; someone you send a request to sees the same name and photo to decide, while a sender only sees your code until you accept. Your workouts, e-mail and phone are never shown.</li>
+  <li><strong>Crash reports</strong>: the technical report of a crash (where in the code, app version, device model, Android version), without workouts, photos or health data.</li>
+  <li><strong>Access and security records</strong>: date, time and IP address of sign-ins and use of the app (at most one record every 10 minutes), as Brazil's Marco Civil da Internet (art. 15) requires; counts of attempts to block attacks.</li>
+  <li><strong>Music on the watch</strong> (optional): only the playing media's information. <strong>Voice cues</strong> use the device's text-to-speech; no microphone.</li>
+  <li><strong>Ferfit Pro</strong> (optional): sold and billed by Google Play; Ferfit never receives payment data and keeps only the subscription status, plan, expiry and the purchase record.</li>
+  <li><strong>Website</strong>: messages sent through the contact form.</li>
 </ul>
 
-<h2>2. Where the data is kept</h2>
-<p>On your devices (photos in the app's private storage); synced directly between phone and watch (encrypted); in your <strong>Ferfit account in Cloud Firestore</strong> (account record, subscription status and app data, not photos), on Google servers in São Paulo; and, as a backup with the progress photos, in the “Ferfit” folder of <strong>your</strong> Google Drive (restricted <em>drive.file</em> scope). Signing out takes the data off the phone and the watch (it stays in your account and Drive), so whoever signs in next on the same device only sees their own data; the app does not use Android's automatic backup.</p>
+<h2>3. Purposes and legal bases</h2>
+<p>Account, sync, workouts, friends and challenges: performance of the contract in the Terms of use (LGPD art. 7, V). Health data (heart rate, sleep, weight and body composition, measurements, progress photos): your specific, highlighted consent (art. 11, I), given at sign-in and in the Android and Health Connect permissions. Location, Strava, notices and music: your consent when you turn each feature on. Subscription records: contract and legal obligations (art. 7, II and V). Access records and proof of acceptance: legal obligation and exercise of rights (art. 7, II and VI). Security, crash reports and backups: legitimate interest in keeping the service safe and working (art. 7, IX). Withdraw consent by turning the permission or feature off, or by deleting the account.</p>
 
-<h2>3. Sharing</h2>
-<p>No data is sold or shared. Google (Firebase and Drive) stores the data for your account, and Google Play processes the subscription purchase under Google's privacy policy. Other transfers only happen when you ask: writing to Health Connect and images you choose to share.</p>
+<h2>4. Where the data is kept</h2>
+<p>On your devices (photos in the app's private storage); synced directly between phone and watch (encrypted); in your <strong>Ferfit account</strong> (account record, subscription status, questionnaire and app data, not photos), in Ferfit's own database hosted by Hostinger in São Paulo; in daily database backups on the server and in an <strong>encrypted</strong> off-site copy on GitHub (United States), encrypted on the server with a key only Ferfit holds; and, with the progress photos, in the “Ferfit” folder of <strong>your</strong> Google Drive (restricted <em>drive.file</em> scope). Signing out takes the data off the phone and the watch; the app does not use Android's automatic backup.</p>
 
-<h2>4. Consent</h2>
-<p>By signing in you accept this policy and consent to the processing of your data, including health data, for these purposes (Brazilian LGPD, art. 7 and 11). You can withdraw it at any time by deleting your account.</p>
+<h2>5. Sharing and international transfers</h2>
+<p>No data is sold. Service providers: Hostinger (servers, database, site and e-mail; Brazil), Google (sign-in, notifications, Google Play billing, your Drive copy, phone-watch sync; United States and other countries), GitHub (the encrypted backup, 90 days; United States) and Strava (the workouts you choose to send; United States). Data is also disclosed when the law requires it. Transfers abroad follow LGPD art. 33: they are needed to provide the service you asked for (art. 33, IX) and rely on these providers' contractual safeguards.</p>
 
-<h2>5. Your controls and deletion</h2>
-<p>Delete workouts, measurements and photos in the app at any time. Delete your account in Settings › Account › Delete account: the account and all data kept in it in Firebase are removed at once; or request it by email as described at <a href="https://ofernandojr.github.io/ferfit-legal/excluir-conta.html">ofernandojr.github.io/ferfit-legal/excluir-conta.html</a>. Deleting the account or uninstalling <strong>does not cancel the subscription</strong>: cancel it in Google Play › Payments &amp; subscriptions. Uninstalling deletes the data on the device; delete the Drive backup in the “Ferfit” folder and revoke access at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+<h2>6. Retention</h2>
+<p>Account and app data: while the account exists, deleted at once with it. Database backups: 14 days on the server, 90 days in the encrypted copy. Access records: 6 months. Crash reports: 90 days. Usage counts: 12 months, unlinked from you when the account is deleted. In-app notices: 60 days. Contact messages: 12 months. A disconnected Strava link: 90 days. Sessions: until you sign out, at most 180 days. Subscription purchase records: 5 years, unlinked from a deleted account. Your Drive copy: you decide.</p>
 
-<h2>6. Security, health and children</h2>
-<p>Connections are encrypted and the database rules let each account read and write only its own data. Ferfit is not a medical device. The app is not directed to children under 13.</p>
+<h2>7. Your rights</h2>
+<p>Under LGPD art. 18 you may ask for confirmation and access, correction, anonymization, blocking or deletion, portability (a JSON copy), deletion of data processed with consent, information about sharing and about not consenting, withdrawal of consent and objection. In the app: Profile › Account and subscription (edit, <strong>Download my data</strong>, delete account); or by e-mail to <a href="mailto:suporte@ferfit.com.br">suporte@ferfit.com.br</a> from your account's address, answered within 15 days. You may also complain to Brazil's data protection authority (ANPD), <a href="https://www.gov.br/anpd">gov.br/anpd</a>.</p>
 
-<h2>7. Changes and contact</h2>
-<p>Changes will be posted on this page with a new date. Questions or requests about your data: <a href="mailto:fejrdev@outlook.com">fejrdev@outlook.com</a>.</p>
+<h2>8. Account deletion</h2>
+<p>Delete workouts, measurements and photos in the app at any time. Delete your account in Profile › Account and subscription › Delete account: the account and all data kept in it are removed at once; or request it by e-mail as described at <a href="https://ferfit.com.br/excluir-conta">delete account</a>. Deleting the account or uninstalling <strong>does not cancel the subscription</strong>: cancel it in Google Play › Payments &amp; subscriptions. Delete the Drive backup in the “Ferfit” folder and revoke access at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</p>
+
+<h2>9. Security and incidents</h2>
+<p>Connections are encrypted (HTTPS); each account only reaches its own data; passwords and sessions are stored only hashed; the database is not exposed to the internet; the team panel accepts only authorized accounts and logs what is done. If a security incident may bring you relevant risk or harm, we tell you and the ANPD within 3 business days.</p>
+
+<h2>10. Cookies, automated decisions, health and children</h2>
+<p>The website uses no advertising, analytics or tracking cookies; the only cookie is the team panel's session. The app uses no cookies. Ferfit uses no artificial intelligence and makes no automated decisions affecting your rights: its suggestions follow fixed rules on your device. Ferfit is not a medical device. The app is not directed to children under 13; teenagers 13 to 17 should use it with a parent's or guardian's permission.</p>
+
+<h2>11. Changes</h2>
+<p>New versions are posted on this page with a new date; important changes are shown in the app, which asks for your acceptance again.</p>
 </main>
 </body>
 </html>
