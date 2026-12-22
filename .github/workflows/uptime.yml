@@ -17,19 +17,31 @@ concurrency:
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
 
+      # Most "down" alerts were one run whose 3 attempts all timed out while connecting, and the next run hours later
+      # found it up. So: try both hosts the app uses, and only call the API down when a second round, 3 minutes later,
+      # fails too. Each attempt logs curl's exit code, HTTP status and connect time, to tell a timeout from an error.
       - name: Check the Ferfit API
         id: check
         run: |
+          probe() {
+            for host in ferfit.com.br www.ferfit.com.br; do
+              body=$(curl -sS -m 15 -w '\n%{http_code} %{time_connect}' "https://$host/api/v1/health" 2>&1); code=$?
+              echo "$host curl=$code $(echo "$body" | tail -n1) $(echo "$body" | head -n1 | cut -c1-120)"
+              if echo "$body" | grep -q '"ok":true' && echo "$body" | grep -q '"db":true'; then return 0; fi
+            done
+            return 1
+          }
           ok=false
-          for i in 1 2 3; do
-            body=$(curl -fsS -m 20 https://ferfit.com.br/api/v1/health || true)
-            if echo "$body" | grep -q '"ok":true' && echo "$body" | grep -q '"db":true'; then ok=true; break; fi
-            echo "attempt $i: ${body:-no answer}"
-            sleep 20
+          for round in 1 2; do
+            for i in 1 2 3; do
+              if probe; then ok=true; break 2; fi
+              sleep 20
+            done
+            [ "$round" = 1 ] && { echo "round 1 failed, checking again in 3 minutes"; sleep 180; }
           done
           echo "ok=$ok" >> "$GITHUB_OUTPUT"
 
